@@ -1,10 +1,10 @@
 # Alma 子智能体同步
 
-这个私有仓库保存来源电脑的 Alma 子智能体配置。`alma-agent-profiles.json` 包含角色 ID、提示词、委派关系、执行模式、偏好模型和推理档位。各台电脑单独管理中继、证书、代理和模型账号。
+这个公开仓库保存来源电脑的 Alma 子智能体配置。`alma-agent-profiles.json` 包含角色 ID、提示词、委派关系、执行模式、偏好模型和推理档位。各台电脑单独管理中继、证书、代理和模型账号。
 
 ## 在 win-dev 导入
 
-打开 Alma，用有权访问此仓库的 GitHub 账号克隆后，在 PowerShell 执行：
+保持 Alma 运行，在 PowerShell 执行以下命令。克隆公开仓库无需登录 GitHub。
 
 ```powershell
 git clone https://github.com/airpot/alma-agent-sync.git
